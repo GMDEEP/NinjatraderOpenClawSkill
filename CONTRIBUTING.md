@@ -23,4 +23,4 @@ See [README.md](README.md) for full documentation.
   - Order management, property patterns
   - Common compile errors & fixes (11 patterns)
   - NT7→NT8 migration reference
-  - GMDEEP-specific deployment notes
+  - SSH deployment notes
