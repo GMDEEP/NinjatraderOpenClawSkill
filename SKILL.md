@@ -354,14 +354,17 @@ Draw.Dot(this, "entry" + CurrentBar, true, 0, Low[0] - TickSize, Brushes.Green);
 
 ---
 
-## 15. GMDEEP-SPECIFIC NOTES
+## 15. SSH DEPLOY NOTES
+
+Replace `<nt8-host>` with your SSH host alias and `<windows-user>` with your Windows
+user name. Keep your real values in a private `SKILL.local.md` (gitignored), not here.
 
 ```bash
 # SSH deploy
-scp MyStrategy.cs gmdeep:"C:/Users/stewa/Documents/NinjaTrader 8/bin/Custom/Strategies/"
+scp MyStrategy.cs <nt8-host>:"C:/Users/<windows-user>/Documents/NinjaTrader 8/bin/Custom/Strategies/"
 
 # Verify arrival
-ssh gmdeep "dir \"C:\Users\stewa\Documents\NinjaTrader 8\bin\Custom\Strategies\MyStrategy.cs\""
+ssh <nt8-host> "dir \"C:\Users\<windows-user>\Documents\NinjaTrader 8\bin\Custom\Strategies\MyStrategy.cs\""
 ```
 
 ### ⚠️ SSH Gotchas

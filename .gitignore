@@ -12,3 +12,6 @@ Thumbs.db
 # Temp files
 *.tmp
 *.bak
+
+# Private local notes (real host aliases, user paths)
+*.local.md

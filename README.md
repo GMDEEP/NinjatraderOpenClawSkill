@@ -38,7 +38,7 @@ openclaw skills install ninjatrader-dev
 | **Validation Checklist** | Pre-compile verification across 6 categories |
 | **Debug Output** | Print(), TraceOrders, Draw debug, Alert patterns |
 | **NT7→NT8 Migration** | 11-row conversion table (DrawHorizontalLine→Draw.HorizontalLine, etc.) |
-| **GMDEEP-Specific Notes** | SSH deploy commands, gotchas |
+| **SSH Deploy Notes** | SSH deploy commands, gotchas |
 
 ## Example: Fixing Missing Using Directives
 
